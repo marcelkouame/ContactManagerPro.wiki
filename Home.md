@@ -2,15 +2,15 @@ Welcome to the ContactManagerPro wiki!
 
 Contact Manager Pro - Contact Management System
 
-# # # # OVERVIEW
-## ## ## ## The Contact Manager Pro was developed as a WPF application using an N-Tier application architecture. A Business Logic Layer, Entities Layer, and Data Context Layer have been developed as dependencies within the application.
+**OVERVIEW**
+_The Contact Manager Pro was developed as a WPF application using an N-Tier application architecture. A Business Logic Layer, Entities Layer, and Data Context Layer have been developed as dependencies within the application._
 
-INCLUDED FILES
-README.pdf
-ContactManagementSystem (Project Directory including Visual Studio Solution files)
-CHECKSUM
-CRC-32 (For Data): F015A1DC
-CRC-32 (For Data and Names): C145889B
+**INCLUDED FILES**
+1. README.pdf
+2. ContactManagementSystem (Project Directory including Visual Studio Solution files)
+- CHECKSUM
+-- CRC-32 (For Data): F015A1DC
+-- CRC-32 (For Data and Names): C145889B
 Size: 36MB
 ContactManagementSystemDB.bak
 CHECKSUM
